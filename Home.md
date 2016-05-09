@@ -1,4 +1,4 @@
-**Description:** 
+**Description:**    
 We're planning on doing a social media application that allows user's suffering from depression to express their thoughts to other people also suffering from the condition. Essentially, it provides a comfortable outlet for these individuals to share what they're thinking because doing so on a regular social media application would be rather impractical and frightening.    
 **Features:**   
 We will be implementing features such as a goal tracker where the patients can write a chronological list of the tasks they wish to do to overcome their depression. Whenever they pass a goal, they can share it to give others inspiration.
