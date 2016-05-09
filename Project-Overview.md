@@ -8,5 +8,5 @@ Prototype:
 
 **Demo: **
 
-[Video Demo](https://www.youtube.com/watch?v=U4y9CHS8Ht0&index=7&list=PL5c8jw376OUYj_HV3KU2GYRVBnn2a2Qm3)
+[Video Demo](https://www.youtube.com/watch?v=U4y9CHS8Ht0&index=7&list=PL5c8jw376OUYj_HV3KU2GYRVBnn2a2Qm3)    
 [Daily Update in development phase](http://www.medappjam.com/category/medappjam2015/team8/)
